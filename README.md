@@ -1,3 +1,5 @@
+
+
 # Chat App
 
 Aplikasi realtime chat dibuat menggunakan :
@@ -64,4 +66,4 @@ Aplikasi realtime chat dibuat menggunakan :
 
 - Run `npm install`
 
-- Run `node app.js`
+- Run `npm start`
